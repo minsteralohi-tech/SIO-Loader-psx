@@ -1,0 +1,107 @@
+name: Build PSX Serial Loader
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install MIPS compiler and tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            gcc-mipsel-linux-gnu \
+            binutils-mipsel-linux-gnu
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install host-side Python dependencies
+        run: python -m pip install -r tools/requirements.txt
+
+      - name: Run host-side protocol tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build PS-EXE
+        env:
+          PSXSL_GCC: mipsel-linux-gnu-gcc
+          PSXSL_PYTHON: python
+        run: |
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Validate PS-EXE header
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import struct
+
+          path = Path("build/psx-serial-loader.exe")
+          data = path.read_bytes()
+          if data[:8] != b"PS-X EXE":
+              raise SystemExit("bad PS-EXE signature")
+          entry, _gp, load, size = struct.unpack_from("<IIII", data, 0x10)
+          if entry != 0x801E0000 or load != 0x801E0000:
+              raise SystemExit(
+                  f"unexpected entry/load: {entry:#x}/{load:#x}"
+              )
+          if size == 0 or len(data) != 0x800 + size:
+              raise SystemExit(
+                  f"invalid payload size: header={size}, file={len(data)}"
+              )
+          print(
+              f"valid PS-EXE: entry={entry:#010x}, "
+              f"load={load:#010x}, payload={size:#x}"
+          )
+          PY
+
+      - name: Create build archive
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile
+
+          files = (
+              Path("build/psx-serial-loader.exe"),
+              Path("build/psx-serial-loader.elf"),
+              Path("build/psx-serial-loader.map"),
+          )
+          with zipfile.ZipFile(
+              "psx-serial-loader-build.zip",
+              "w",
+              compression=zipfile.ZIP_DEFLATED,
+          ) as archive:
+              for path in files:
+                  archive.write(path, path.as_posix())
+          PY
+
+      - name: Create source archive
+        run: git archive --format=zip --prefix=psx-serial-loader/ HEAD \
+          -o psx-serial-loader-source.zip
+
+      - name: Upload PS-EXE and build files
+        uses: actions/upload-artifact@v4
+        with:
+          name: psx-serial-loader-build
+          if-no-files-found: error
+          path: psx-serial-loader-build.zip
+
+      - name: Upload source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: psx-serial-loader-source
+          if-no-files-found: error
+          path: psx-serial-loader-source.zip
