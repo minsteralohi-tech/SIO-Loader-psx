@@ -1,0 +1,304 @@
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .pdr           0x00000000       0xe0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .comment       0x00000000       0x13 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .pdr           0x00000000       0x60 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .comment       0x00000000       0x13 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .pdr           0x00000000       0x80 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .comment       0x00000000       0x13 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .text          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .data          0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .bss           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .reginfo       0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .MIPS.abiflags
+                0x00000000       0x18 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .pdr           0x00000000       0x20 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+ .comment       0x00000000       0x13 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+LOADER_RAM       0x801e0000         0x0001f000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+LOAD C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+LOAD C:/Users/SKWork/AppData/Roaming/mips/versions/v16.1.0/bin/../lib/gcc/mipsel-none-elf/16.1.0\libgcc.a
+                0x801e0000                        .loader_start = ORIGIN (LOADER_RAM)
+
+.text           0x801e0000      0x8bc
+ *(.text._start)
+ .text._start   0x801e0000       0x54 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+                0x801e0000                _start
+ *(.text .text.*)
+ .text.bios_calls
+                0x801e0054       0x30 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+                0x801e0054                bios_add_device
+                0x801e0060                bios_remove_device
+                0x801e006c                bios_open
+                0x801e0078                bios_close
+ .text.launch_exe
+                0x801e0084       0x4c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+                0x801e0084                launch_exe
+ .text.serial_init
+                0x801e00d0       0x2c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e00d0                serial_init
+ .text.serial_drain
+                0x801e00fc       0x58 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e00fc                serial_drain
+ .text.serial_getc
+                0x801e0154       0x50 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e0154                serial_getc
+ .text.serial_putc
+                0x801e01a4       0x40 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e01a4                serial_putc
+ .text.serial_read
+                0x801e01e4       0x58 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e01e4                serial_read
+ .text.serial_write
+                0x801e023c       0x48 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e023c                serial_write
+ .text.serial_write_text
+                0x801e0284       0x54 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                0x801e0284                serial_write_text
+ .text.tty_stub
+                0x801e02d8        0x8 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .text.tty_action
+                0x801e02e0       0x40 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .text.tty_install
+                0x801e0320       0x84 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+                0x801e0320                tty_install
+ .text.read_u32
+                0x801e03a4       0x4c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .text.write_tag
+                0x801e03f0       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .text.report_failure
+                0x801e0400       0x40 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .text.loader_run
+                0x801e0440      0x43c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+                0x801e0440                loader_run
+ .text.startup.main
+                0x801e087c       0x40 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+                0x801e087c                main
+
+.rodata         0x801e08bc      0x26c
+ *(.rodata .rodata.*)
+ .rodata.tty_description
+                0x801e08bc        0x9 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ *fill*         0x801e08c5        0x3 
+ .rodata.tty_name
+                0x801e08c8        0x4 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .rodata.report_failure.str1.4
+                0x801e08cc      0x24e C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+                                 0x34 (size before relaxing)
+ .rodata.loader_run.str1.4
+                0x801e0b1a        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+                                0x1d5 (size before relaxing)
+ *fill*         0x801e0b1a        0x2 
+ .rodata.command.0
+                0x801e0b1c        0x4 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .rodata.exe_magic.1
+                0x801e0b20        0x8 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .rodata.main.str1.4
+                0x801e0b28        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+                                 0x42 (size before relaxing)
+
+.data           0x801e0b28       0x48
+                0x801e0b30                        _gp = ALIGN (0x10)
+ *(.data .data.*)
+ .data.tty_device
+                0x801e0b28       0x48 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ *(.sdata .sdata.*)
+
+.bss            0x801e0b70     0x1800
+                0x801e0b70                        _bss_start = .
+ *(.sbss .sbss.*)
+ *(.bss .bss.*)
+ .bss.loader_stack
+                0x801e0b70     0x1000 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .bss.header_bytes
+                0x801e1b70      0x800 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ *(COMMON)
+                0x801e2370                        . = ALIGN (0x10)
+                0x801e2370                        _bss_end = .
+                0x801e2370                        _loader_end = .
+
+/DISCARD/
+ *(.note.*)
+ *(.comment)
+ *(.MIPS.abiflags)
+ *(.reginfo)
+                0x00000001                        ASSERT ((_loader_end <= (ORIGIN (LOADER_RAM) + LENGTH (LOADER_RAM))), standalone serial loader does not fit in reserved high RAM)
+OUTPUT(C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\psx-serial-loader.elf elf32-littlemips)
+
+.pdr            0x00000000        0x0
+ .pdr           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .pdr           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .pdr           0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+
+.gnu.attributes
+                0x00000000       0x10
+ .gnu.attributes
+                0x00000000       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .gnu.attributes
+                0x00000010       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .gnu.attributes
+                0x00000020       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .gnu.attributes
+                0x00000030       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .gnu.attributes
+                0x00000040       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .gnu.attributes
+                0x00000050       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .gnu.attributes
+                0x00000060       0x10 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.mdebug.abi32   0x00000000        0x0
+ .mdebug.abi32  0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .mdebug.abi32  0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .mdebug.abi32  0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .mdebug.abi32  0x00000000        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_line     0x00000000      0xb31
+ .debug_line    0x00000000       0x59 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .debug_line    0x00000059       0x4c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .debug_line    0x000000a5       0x5b C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .debug_line    0x00000100      0x2ec C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_line    0x000003ec      0x17b C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_line    0x00000567      0x55f C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_line    0x00000ac6       0x6b C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_line_str
+                0x00000000       0x66
+ .debug_line_str
+                0x00000000       0x66 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+                                 0x50 (size before relaxing)
+ .debug_line_str
+                0x00000066        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+                                 0x56 (size before relaxing)
+ .debug_line_str
+                0x00000066        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+                                 0x52 (size before relaxing)
+
+.debug_info     0x00000000     0x139b
+ .debug_info    0x00000000       0x31 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .debug_info    0x00000031       0x52 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .debug_info    0x00000083       0x31 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .debug_info    0x000000b4      0x2fb C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_info    0x000003af      0x495 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_info    0x00000844      0xa3b C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_info    0x0000127f      0x11c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_abbrev   0x00000000      0x74a
+ .debug_abbrev  0x00000000       0x28 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .debug_abbrev  0x00000028       0x28 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .debug_abbrev  0x00000050       0x28 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .debug_abbrev  0x00000078      0x150 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_abbrev  0x000001c8      0x1e9 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_abbrev  0x000003b1      0x2db C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_abbrev  0x0000068c       0xbe C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_aranges  0x00000000      0x138
+ .debug_aranges
+                0x00000000       0x20 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+ .debug_aranges
+                0x00000020       0x20 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+ .debug_aranges
+                0x00000040       0x20 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+ .debug_aranges
+                0x00000060       0x50 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_aranges
+                0x000000b0       0x30 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_aranges
+                0x000000e0       0x38 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_aranges
+                0x00000118       0x20 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_str      0x00000000      0x5a5
+ .debug_str     0x00000000      0x5a5 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\crt0.o
+                                 0x65 (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\bios_calls.o
+                                 0x9c (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\launch.o
+                                 0x6b (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+                                0x263 (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+                                0x327 (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+                                0x43c (size before relaxing)
+ .debug_str     0x000005a5        0x0 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+                                0x1f6 (size before relaxing)
+
+.debug_loclists
+                0x00000000      0x586
+ .debug_loclists
+                0x00000000      0x1b5 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_loclists
+                0x000001b5       0xcd C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_loclists
+                0x00000282      0x304 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+
+.debug_rnglists
+                0x00000000      0x241
+ .debug_rnglists
+                0x00000000       0x4f C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_rnglists
+                0x0000004f       0x2c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_rnglists
+                0x0000007b      0x1b3 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_rnglists
+                0x0000022e       0x13 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
+
+.debug_frame    0x00000000      0x1c4
+ .debug_frame   0x00000000       0xac C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\serial.o
+ .debug_frame   0x000000ac       0x64 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\tty.o
+ .debug_frame   0x00000110       0x8c C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\loader.o
+ .debug_frame   0x0000019c       0x28 C:\Users\SKWork\Desktop\CHATGPT PSX-XBM\PSX-Serial-Loader-Standalone\build\main.o
