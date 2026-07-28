@@ -89,8 +89,7 @@ jobs:
           PY
 
       - name: Create source archive
-        run: git archive --format=zip --prefix=psx-serial-loader/ HEAD \
-          -o psx-serial-loader-source.zip
+        run: git archive --format=zip --prefix=psx-serial-loader/ HEAD -o psx-serial-loader-source.zip
 
       - name: Upload PS-EXE and build files
         uses: actions/upload-artifact@v4
